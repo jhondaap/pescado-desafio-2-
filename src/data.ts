@@ -1,11 +1,16 @@
 import { MenuItem, ExtraItem, Review, CaliNeighborhood } from './types';
 
 // Import our generated images
+import heroImg from './assets/images/hero_fried_fish_1784239072023.jpg';
+import comboPersonalImg from './assets/images/combo_personal_1784239083358.jpg';
+import comboFamiliarImg from './assets/images/combo_familiar_1784239093706.jpg';
+import pataconesImg from './assets/images/adicionales_patacones_1784239105244.jpg';
+
 export const IMAGES = {
-  hero: '/src/assets/images/hero_fried_fish_1784239072023.jpg',
-  comboPersonal: '/src/assets/images/combo_personal_1784239083358.jpg',
-  comboFamiliar: '/src/assets/images/combo_familiar_1784239093706.jpg',
-  patacones: '/src/assets/images/adicionales_patacones_1784239105244.jpg'
+  hero: heroImg,
+  comboPersonal: comboPersonalImg,
+  comboFamiliar: comboFamiliarImg,
+  patacones: pataconesImg
 };
 
 export const MENU_ITEMS: MenuItem[] = [
