@@ -1,0 +1,6 @@
+{
+  "name": "Pescados Apanados Desafío 2",
+  "description": "Menú express interactivo y optimizador de pedidos a domicilio para Pescados Apanados Desafío 2 en Cali, con paleta de colores crocante y fresco, prueba social y envíos rápidos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
